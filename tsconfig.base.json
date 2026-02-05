@@ -1,0 +1,46 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "baseUrl": ".",
+    "outDir": "./dist/out-tsc",
+    "strict": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "sourceMap": true,
+    "declaration": false,
+    "experimentalDecorators": true,
+    "moduleResolution": "bundler",
+    "importHelpers": true,
+    "target": "ES2022",
+    "module": "ES2022",
+    "useDefineForClassFields": false,
+    "lib": ["ES2022", "dom"],
+    "paths": {
+      "@org/shared/ui": ["libs/shared/ui/index.ts"],
+      "@org/shared/data-access": ["libs/shared/data-access/index.ts"],
+      "@org/shared/util": ["libs/shared/util/index.ts"],
+      "@org/features/auth/feature": ["libs/features/auth/feature/index.ts"],
+      "@org/features/auth/data-access": ["libs/features/auth/data-access/index.ts"],
+      "@org/features/auth/ui": ["libs/features/auth/ui/index.ts"],
+      "@org/features/dashboard/feature": ["libs/features/dashboard/feature/index.ts"],
+      "@org/features/dashboard/data-access": ["libs/features/dashboard/data-access/index.ts"],
+      "@org/features/dashboard/ui": ["libs/features/dashboard/ui/index.ts"],
+      "@org/features/users/feature": ["libs/features/users/feature/index.ts"],
+      "@org/features/users/data-access": ["libs/features/users/data-access/index.ts"],
+      "@org/features/users/ui": ["libs/features/users/ui/index.ts"],
+      "@org/features/settings/feature": ["libs/features/settings/feature/index.ts"],
+      "@org/features/settings/data-access": ["libs/features/settings/data-access/index.ts"],
+      "@org/features/settings/ui": ["libs/features/settings/ui/index.ts"]
+    }
+  },
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
+  }
+}

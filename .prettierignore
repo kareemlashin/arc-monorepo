@@ -1,0 +1,15 @@
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+coverage
+.angular
+
+# IDE
+.idea
+.vscode
+
+# Misc
+*.lock
+package-lock.json
